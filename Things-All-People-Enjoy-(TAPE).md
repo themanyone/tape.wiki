@@ -9,12 +9,14 @@
 
 # The Vision of Tape
 Above all, tape needs to be
+
     * Simple. Tape format is simpler than tar, but (only slightly) more complicated than cat.
     * Compatible with existing players and viewers. Everything works with tape!
     * Extendable. Literally almost any data can be put on tape.
 
 # But tape can do so much more, and more
 That's the secret with keeping things simple. Simplicity has a way of enabling all sorts of abilities. What could be simpler than sticking things together with tape? And yet we can use it to create masterpieces.
+
     * Optionally Attach databases with (extensive!) information about each file.
     * Attach digital signatures. Make sh't authentic.
     * Make self-playing archives.
