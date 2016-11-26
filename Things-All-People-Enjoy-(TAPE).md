@@ -19,3 +19,6 @@ That's the secret with keeping things simple. Simplicity has a way of enabling a
     * Attach digital signatures. Make sh't authentic.
     * Make self-playing archives.
     * Tapes within tapes. Tapeception!
+
+# Source code available
+Get started with tape. Download now from https://github.com/themanyone/tape
