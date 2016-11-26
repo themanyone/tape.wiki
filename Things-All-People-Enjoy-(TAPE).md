@@ -23,4 +23,5 @@ That's the secret with keeping things simple. Simplicity has a way of enabling a
     * Tapes within tapes. Tapeception!
 
 # Source code available
-Start playing with tape immediately. Download now from https://github.com/themanyone/tape
+You should start playing with tape immediately. Download now from https://github.com/themanyone/tape
+Don't want to compile? Stay tuned. A windows build is coming soon.
