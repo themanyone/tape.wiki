@@ -24,4 +24,5 @@ That's the secret with keeping things simple. Simplicity has a way of enabling a
 
 # Source code available
 You should start playing with tape immediately. Download now from https://github.com/themanyone/tape
-Don't want to compile? Stay tuned. A windows build is coming soon.
+
+Don't want to compile from source? Stay tuned. A windows build is in the works.
