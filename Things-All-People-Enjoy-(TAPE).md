@@ -19,11 +19,12 @@ Above all, tape needs to be
     * Memories, man. Memories.
 
 # But wait, there's more.
-That's the secret with keeping things simple. Simplicity has a way of enabling all sorts of abilities. What could be simpler than sticking things together with tape? And yet we can use it to create masterpieces.
+That's the secret with keeping things simple. Simplicity has a way of enabling all sorts of abilities. What could be simpler than sticking things together with tape? And yet we can use it to create masterpieces. Tape was originally intended to stick things to the end of streaming media files, but it may just work with most other types of files and things. If not, they can always be un-stuck (extracted) later. It's like a regular zip archive only it plays.
 
-    * Optionally Attach databases with (extensive!) information about each file.
-    * Attach digital signatures. Make sh't authentic.
-    * Make self-playing archives.
+    * Optionally Attach databases with (extensive!) information about each file
+    * Attach digital signatures. Make sh't authentic
+    * Make self-playing archives
+    * Stick games and other bonus content onto media files
     * Tapes within tapes. Tapeception!
 
 # Source code available
