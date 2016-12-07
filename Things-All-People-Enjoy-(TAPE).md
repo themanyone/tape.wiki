@@ -9,7 +9,7 @@ Above all, tape needs to be
 * Compatible with existing players and viewers. Everything works with tape!
 * Extendable. Literally, almost any files can be stuck together with tape.
 * Reversible. Put a catalog at the end, so files may be extracted later.
-* Stable command line tool. Optional graphical interface coming soon.
+* Stable as a command line tool. Optional graphical interface coming soon.
 
 ## Mission statement: Putting it all together.
 
@@ -31,12 +31,12 @@ Tape was originally intended to stick things to the end of streaming media files
 * Attach digital signatures. Make sh't authentic.
 * Make self-playing archives.
 * Stick games and other bonus content onto media files.
-* Bundle content with executables eliminating separate resource file.
+* Bundle content with executables eliminating separate resource files.
 * Tapes within tapes. "Tapeception!"
 
 ## But XYZ format already does that
 
-Sure, there are ID3 tags for mp3 files, EXIF tags for .jpg files, .crt caption files for movies, and a host of other metadata tags and different ways of accessing them. All these different formats and none of them are compatible. It takes a different editor to edit each one. Tape aims to either bypass or replace most of that complexity. 
+Sure, there are ID3 tags for mp3 files, EXIF tags for .jpg files, .crt caption files for movies, and a host of other metadata tags and different ways of accessing them. All these different formats and none of them are compatible. It takes a different editor to edit each one. Those tags are handy for content creators, and there is even a hack to put low-quality album art inside of ID3 tags, but they are not versatile enough. Tape can attach just about anything to anything.
 
 ## Source code available
 You should start playing with tape immediately. Download now from https://github.com/themanyone/tape
