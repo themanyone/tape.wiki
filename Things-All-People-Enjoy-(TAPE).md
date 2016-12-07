@@ -32,6 +32,7 @@ Tape was originally intended to stick things to the end of streaming media files
 * Make self-playing archives.
 * Stick games and other bonus content onto media files.
 * Bundle content with executables eliminating separate resource files.
+* Tape has been re-written as a library for easy linking with other programs.
 * Tapes within tapes. "Tapeception!"
 
 ## But XYZ format already does that
