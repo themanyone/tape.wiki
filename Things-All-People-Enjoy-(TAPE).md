@@ -3,13 +3,12 @@
 
 ![Tape!](https://camo.githubusercontent.com/4c224e0e2bc03f2748f844e04ad8531347cecc45/68747470733a2f2f656e637279707465642d74626e322e677374617469632e636f6d2f696d616765733f713d74626e3a414e6439476352477858727478596b6a36666a6b752d7434527357704d386e3855556273414b4e3771704b43576431656f6e314b6c774656)
 ## The Vision of Tape
-Above all, tape needs to be
 
 * Simple. Stick those files together with tape.
 * Compatible with existing players and viewers. Everything works with tape!
 * Extendable. Literally, almost any files can be stuck together with tape.
 * Reversible. Put a catalog at the end, so files may be extracted later.
-* Stable as a command line tool. Optional graphical interface coming soon.
+* Stable. Tape is a command line tool. Optional graphical interface coming soon.
 
 ## Mission statement: Putting it all together.
 
