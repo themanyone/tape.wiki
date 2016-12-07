@@ -5,9 +5,10 @@
 # The Vision of Tape
 Above all, tape needs to be
 
-    * Simple. Just stick files together with a catalog at the end.
+    * Simple. Just stick files together
     * Compatible with existing players and viewers. Everything works with tape!
-    * Extendable. Literally, almost any data can be put on tape.
+    * Extendable. Literally, almost any data can be put on tape
+    * Put a catalog at the end, so files may be extracted later
 
 # Why we should tape stuff together
 
