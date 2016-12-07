@@ -7,7 +7,7 @@ Above all, tape needs to be
 
 * Simple. Stick those files together with tape.
 * Compatible with existing players and viewers. Everything works with tape!
-* Extendable. Literally, almost any files can be put on tape.
+* Extendable. Literally, almost any files can be stuck together with tape.
 * Reversible. Put a catalog at the end, so files may be extracted later.
 * Stable command line tool. Optional graphical interface coming soon.
 
