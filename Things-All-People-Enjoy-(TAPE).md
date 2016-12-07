@@ -25,7 +25,8 @@ Above all, tape needs to be
 # But wait, there's more.
 Tape was originally intended to stick things to the end of streaming media files, but it may just work with most other types of files and things. If not, they can always be un-stuck (extracted) later. It's like a regular zip archive only it plays. That's the secret of keeping things simple. Simplicity has a way of enabling all sorts of abilities. What could be simpler than sticking things together with tape? And yet we can use it to create masterpieces.
 
-    * Optionally Attach databases with (extensive!) information about each file.
+    * Optionally compress attachments with free lzma compression.
+    * Attach databases with (extensive!) information about each file.
     * Attach digital signatures. Make sh't authentic.
     * Make self-playing archives.
     * Stick games and other bonus content onto media files.
