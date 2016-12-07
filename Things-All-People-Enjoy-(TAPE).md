@@ -1,7 +1,6 @@
 # Stick files together with tape.  
 ## Compatible with current players!
-
-![Tape!](https://camo.githubusercontent.com/4c224e0e2bc03f2748f844e04ad8531347cecc45/68747470733a2f2f656e637279707465642d74626e322e677374617469632e636f6d2f696d616765733f713d74626e3a414e6439476352477858727478596b6a36666a6b752d7434527357704d386e3855556273414b4e3771704b43576431656f6e314b6c774656)
+<img style="float:right" src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGxXrtxYkj6fjku-t4RsWpM8n8UUbsAKN7qpKCWd1eon1KlwFV">
 ## The Vision of Tape
 
 * Simple. Stick those files together with tape.
@@ -9,6 +8,8 @@
 * Extendable. Literally, almost any files can be stuck together with tape.
 * Reversible. Put a catalog at the end, so files may be extracted later.
 * Stable. Tape is a command line tool. Optional graphical interface coming soon.
+* Fast. No waiting for a large application to load.
+* Free. Copy, share, even sell Tape, but publish a link to the [author's web site](http://thenerdshow.com).
 
 ## Mission statement: Putting it all together.
 
@@ -37,7 +38,8 @@ Tape was originally intended to stick things to the end of streaming media files
 
 Sure, there are ID3 tags for mp3 files, EXIF tags for .jpg files, .crt caption files for movies, and a host of other metadata tags and different ways of accessing them. All these different formats and none of them are compatible. It takes a different editor to edit each one. Those tags are handy for content creators, and there is even a hack to put low-quality album art inside of ID3 tags, but they are not versatile enough. Tape can attach just about anything to anything.
 
-## Source code available
+## Source code with instructions available
+
 You should start playing with tape immediately. Download now from https://github.com/themanyone/tape
 
 Don't want to compile from source? Stay tuned. A windows build is in the works.
