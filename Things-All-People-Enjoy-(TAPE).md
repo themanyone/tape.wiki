@@ -13,7 +13,9 @@ Above all, tape needs to be
 
     * Bundle a bunch of movies or music into one playable file
     * Write on the back of digital photos
-    * Make videos longer without editing them
+    * Make videos longer without editing the original
+    * Put an intro and outro onto videos without editing
+    * Arrange pre-made media scenes like lego bricks
     * Attach reference info to downloads
     * Remind people where that sh't came from
     * Memories, man. Memories.
