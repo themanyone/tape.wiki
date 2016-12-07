@@ -9,6 +9,7 @@ Above all, tape needs to be
     * Compatible with existing players and viewers. Everything works with tape!
     * Extendable. Literally, almost any data can be put on tape.
     * Put a catalog at the end, so files may be extracted later.
+    * A stable command line tool. Optional graphical interface coming soon.
 
 # Why we should tape stuff together
 
