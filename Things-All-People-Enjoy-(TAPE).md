@@ -27,6 +27,7 @@ Tape was originally intended to stick things to the end of streaming media files
     * Attach digital signatures. Make sh't authentic
     * Make self-playing archives
     * Stick games and other bonus content onto media files
+    * Bundle content with executables eliminating separate resource files
     * Tapes within tapes. Tapeception!
 
 # Source code available
