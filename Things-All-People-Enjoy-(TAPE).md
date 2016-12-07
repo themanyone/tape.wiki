@@ -12,7 +12,7 @@ Above all, tape needs to be
 # Why we should tape stuff together
 
     * Bundle a bunch of movies or music into one playable file
-    * Easily take them apart again into their original tracks
+    * Easily take them apart again
     * Write on the back of digital photos
     * Make videos longer without editing the original
     * Put an intro and outro onto videos without editing
